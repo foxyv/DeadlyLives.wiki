@@ -1,1 +1,1 @@
-Welcome to the DeadlyLives wiki!
+Deadly lives is a story about the life of Jaz Halsted, a 23 year old transgender girl who has had very little go right with her life. Isolated from her parents and friends she spends her life scraping for a place in a hostile world. Then out of the blue a person offers her a place in a community of outcasts. However this community hides secrets that will bring her in immediate danger and she will have to fight to preserve the life she has found.
