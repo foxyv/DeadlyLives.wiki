@@ -1,0 +1,1 @@
+Jaz is a transgender woman is picked to join an advanced alien enclave who's mission is defend the earth.
